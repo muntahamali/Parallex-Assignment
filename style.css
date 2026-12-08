@@ -1,0 +1,360 @@
+* {
+  padding: 0; 
+  margin: 0; 
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  width: 100%;
+  overflow-x: clip;
+}
+/*Header Start*/
+header{
+  background-color: rgb(0, 0, 0);
+  color: white;
+  max-width: 100%;
+  min-height: 12vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+h2{
+padding: 17px;
+
+}
+.links a{
+  display: inline-block;
+  font-size: 14px;
+  margin: auto;
+text-decoration: none;
+color: rgba(211, 211, 211, 0.836);
+
+}
+.links a:hover{
+  color: white;
+}
+.menu {
+    padding: 10px;
+    display: none;
+    font-size: 20px;
+  }
+  /*Header End*/
+  /*Content Start*/
+   .container{
+    width: 100%;
+    height: 560px;
+   text-align: center;
+   background-image: linear-gradient(rgba(0, 0, 0, 0.301)) , url(https://pngmagic.com/webp_images/professional-office-interior-background-image_MLXW.webp);
+   background-position: center;
+   background-size: cover;
+  
+   }
+   h1{
+    color: black;
+  padding: 180px;
+  font-family:monospace;
+    font-size: 70px;
+    width: 100vmax;
+   }
+   p{
+   font-size: 20px;
+   font-family:monospace;
+   color: black;
+   
+   }
+   button{
+    padding: 15px 55px;
+    font-size: 18px;
+    background-color: transparent;
+    border: 1px solid black;
+   }
+   button:hover{
+    background-color: black;
+    border: none;
+    color: white;
+   }
+   .parent {
+   width: 100%;
+    height: 1090px;
+   text-align: center;
+   background-image: linear-gradient(rgba(165, 42, 42, 0.164)) , url(https://png.pngtree.com/thumb_back/fw800/background/20240716/pngtree-some-workers-working-in-an-office-image_16015770.jpg);
+   background-position: center;
+   background-size: cover;
+   
+   } 
+   .parent h1{
+    color: white;
+    font-size: 90px;
+   }
+   .box{
+    background-color: rgba(211, 211, 211, 0.267);
+    border: 2px solid white;
+    height: 730px;
+    width: 700px;
+    margin: auto;
+    margin-top: 20px;
+   }
+   .box2{
+    height: 300px;
+    width: 600px;
+    background-image: linear-gradient(rgba(78, 136, 45, 0.144)) , url(https://png.pngtree.com/thumb_back/fw800/background/20251117/pngtree-busy-modern-office-with-employees-working-image_20345741.webp);
+     background-position: center;
+   background-size: cover;
+   margin: auto;
+   margin-top: 10px;
+   }
+   .box p{
+    font-size: 20px;
+    margin: auto;
+     margin-top: 20px;
+  color: black;
+  padding: 20px;
+   }
+  .footer{
+    font-size: 30px;
+    margin-top: 20px;
+    color: black;
+  }
+   .box3{
+    height: 730px;
+    width: 99vw;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaDSxXRlja8CR9gjKM0lz5ayMEUn3DQ6SQiyb3C85MkaaWjPGNH3SeDJ4&s=10);
+     background-position: center;
+   background-size: cover;
+   }
+   .box3 h1{
+    font-size: 90px;
+   margin: 0px 250px;
+    color: navy;
+   }
+   .box3 p{
+    margin-left: 60px;
+    font-size: 25px;
+   }
+   .parallax{
+    color: navy;
+     padding: 50px;
+   }
+   .icons{
+    color: black;
+    font-size: 40px;
+    margin: 0% 50px;
+   }
+   .icons:hover{
+    color: navy;
+   }
+   .box4{
+ 
+     height: 730px;
+    width: 99vw;
+    background-image: linear-gradient(rgba(255, 166, 0, 0.397)) , url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo4R7bW2wT3D17-VTbTLPds0tQ3Y9nH49sfAYK1hreP6TUCW6m4_4OgoyV&s=10);
+    background-position: center;
+   background-size: cover;
+   }
+   
+  .box4 h1{
+    font-size: 90px;
+   margin: 0px 250px;
+    color: black;
+  }
+  .box4 p{
+     margin-right: 500px;
+    font-size: 20px;
+    border-bottom: 2px solid black;
+  }
+  .num{
+    font-size: 50px;
+  }
+  .num p{
+    font-size: 18px;
+  }
+  .box5{
+     height: 730px;
+    width: 99vw;
+    background-image:  url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKYDKtmnBtQ-mWX5EYCVc-Y1KPJXkrf2CKgXBeTOD4VK6vWXJU1o3n478&s=10);
+    background-position: center;
+   background-size: cover;
+  }
+  .box5 h1{
+    font-size: 90px;
+   margin: 0px 250px;
+    color: black;
+  }
+   .box4 p{
+    font-size: 20px;
+   }
+   input{
+    padding: 20px;
+    width: 300px;
+    margin: auto;
+   font-size: 20px;
+   }
+    .footer{
+      width: 100%;
+      height: 90px;
+      background-color: black;
+     margin-top: 0%;
+    }
+    span{
+      color: white;
+      padding: 300px;
+      margin-top: 100px;
+      text-align: center;
+    }
+
+   /*Content End*/
+ /*media qurey Start*/
+ @media (max-width: 1024px) {
+  
+  .links {
+    display: none;
+    flex-direction: column;
+    background-color: black;
+    position: absolute;
+    top: 12vh;
+    right: 0;
+    width: 100%;
+    padding: 20px;
+    gap: 15px;
+    z-index: 1000;
+    text-align: center;
+  }
+
+  .menu {
+    display: block;
+    cursor: pointer;
+    padding-right: 20px;
+  }
+
+  nav:hover .links {
+    display: flex;
+  }
+
+ 
+  h1, .parent h1, .box3 h1, .box4 h1, .box5 h1 {
+    font-size: 55px;
+    padding: 60px 20px 20px 20px;
+    margin: 0 auto;
+    width: 100%;
+    text-align: center;
+  }
+
+
+  .container, .parent, .box3, .box4, .box5 {
+    height: auto;
+    min-height: 500px;
+    width: 100%;
+    padding: 40px 20px;
+  }
+
+
+  .box {
+    width: 90%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .box2 {
+    width: 95%;
+    height: 250px;
+  }
+
+  .box3 p {
+    margin-left: 0;
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .parallax {
+    padding: 20px;
+  }
+
+  .icons {
+    margin: 15px 25px;
+    font-size: 35px;
+  }
+
+
+  .box4 p {
+    margin: 10px auto;
+    width: 85%;
+    text-align: center;
+  }
+
+  
+  .footer {
+    height: auto;
+    padding: 25px 15px;
+    text-align: center;
+  }
+
+  span {
+    padding: 0;
+    margin: 0;
+    display: block;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  h2 {
+    font-size: 18px;
+    padding: 15px;
+  }
+
+ 
+  h1, .parent h1, .box3 h1, .box4 h1, .box5 h1 {
+    font-size: 34px;
+    padding: 30px 10px 15px 10px;
+  }
+
+  p, .box p, .box3 p, .box4 p {
+    font-size: 16px;
+    padding: 10px;
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  button {
+    padding: 12px 30px;
+    font-size: 16px;
+    margin-top: 15px;
+  }
+
+  .box {
+    width: 100%;
+    padding: 15px 10px;
+  }
+
+  .box2 {
+    width: 100%;
+    height: 180px;
+  }
+
+  .icons {
+    font-size: 28px;
+    margin: 10px 15px;
+  }
+
+  .num {
+    font-size: 36px;
+    margin-top: 15px;
+  }
+
+ 
+  input {
+    width: 90%;
+    padding: 14px;
+    font-size: 16px;
+    margin-bottom: 12px;
+    display: block;
+  }
+}
+/*media qurey end*/
